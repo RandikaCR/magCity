@@ -109,7 +109,7 @@
                         <div class="p-a30 bg-gray clearfix m-b30 ">
                             <h2>Send Us a Message</h2>
                             <div class="dzFormMsg"></div>
-                            <form method="POST" class="dzForm" action="">
+                            <form method="POST" class="dzForm" action="{{ route('frontend.contacts.sendMessage') }}">
                                 @csrf
                                 <input type="hidden" value="Contact" name="dzToDo" >
                                 <div class="row">

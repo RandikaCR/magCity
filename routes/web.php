@@ -17,10 +17,13 @@ Route::group([ 'prefix' =>'/'], function () {
     Route::get('/', [Frontend::class, 'index'])->name('frontend.homepage');
     Route::get('/about-us', [Frontend::class, 'aboutUs'])->name('frontend.aboutUs');
     Route::get('/contact-us', [Frontend::class, 'contactUs'])->name('frontend.contactUs');
+    Route::post('/contact-us/send-message', [Frontend::class, 'sendMessage'])->name('frontend.contacts.sendMessage');
     Route::get('/services', [Frontend::class, 'services'])->name('frontend.services');
     Route::get('/our-standard', [Frontend::class, 'ourStandard'])->name('frontend.ourStandard');
     Route::get('/racing-team', [Frontend::class, 'racingTeam'])->name('frontend.racingTeam');
     Route::get('/branches', [Frontend::class, 'branches'])->name('frontend.branches');
+
+    Route::get('/test-mail', [Frontend::class, 'testMail'])->name('frontend.testMail');
 
 
     // B
