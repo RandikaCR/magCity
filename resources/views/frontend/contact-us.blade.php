@@ -61,6 +61,7 @@
                                         <p class="mb-0 footer-banner-item-text-bottom">Nugegoda: <span class="ms-2"><a class="fw-medium" href="tel:+94112199799">0112199799</a></span></p>
                                         <p class="mb-0 footer-banner-item-text-bottom">Ratmalana: <span class="ms-2"><a class="fw-medium" href="tel:+94112626333">0112626333</a></span></p>
                                         <p class="mb-0 footer-banner-item-text-bottom">Gatambe: <span class="ms-2"><a class="fw-medium" href="tel:+94812388699">0812388699</a></span></p>
+                                        <p class="mb-0 footer-banner-item-text-bottom">Negombo: <span class="ms-2"><a class="fw-medium" href="tel:+94744153678">0744153678</a></span></p>
                                     </div>
                                 </li>
                                 <li class="icon-bx-wraper left ">

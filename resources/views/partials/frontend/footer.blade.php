@@ -26,6 +26,7 @@
                                     <li><a href="{{ url('/services#ac-repairs') }}">A/C Repairs</a></li>
                                     <li><a href="{{ url('/services#electrical-repairs') }}">Electrical Repairs</a></li>
                                     <li><a href="{{ url('/services#collision-repairs') }}">Collision Repairs</a></li>
+                                    <li><a href="{{ url('/services#vehicle-painting') }}">Vehicle Painting</a></li>
                                     <li><a href="{{ url('/services#wheel-alignment') }}">Wheel Alignment</a></li>
                                     <li><a href="{{ url('/services#vehicle-detailing') }}">Vehicle Detailing</a></li>
                                     <li><a href="{{ url('/services#accessories') }}">Vehicle Accessories</a></li>

@@ -33,25 +33,10 @@
             </div>
         </div>
         <!-- Breadcrumb  row END -->
+        <div class='mega' id='mega'></div>
+        <div class="sw w" id="sw"></div>
+        <div id="app"></div>
 
-        <div class="bg-gradient-1">
-            <div class="section-full">
-                <div class="container">
-                    <div class="text-center py-4">
-                        <ul class="news-ticker">
-                            <li class="text-uppercase font-34 text-white mb-0">Now welcoming you in <span class="fw-bold">Negombo</span></li>
-                            <li class="text-uppercase font-34 text-white mb-0">Now welcoming you in <span class="fw-bold">Negombo</span></li>
-                            <li class="text-uppercase font-34 text-white mb-0">Now welcoming you in <span class="fw-bold">Negombo</span></li>
-                            <li class="text-uppercase font-34 text-white mb-0">Now welcoming you in <span class="fw-bold">Negombo</span></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="section-full bg-white pb-5">
-            </div>
-        </div>
-
-        <div id="mc-services"></div>
 
     </div>
 
