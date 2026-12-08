@@ -918,6 +918,7 @@ a.cd .t {
 
 .h2g h2{
     color: #fff !important;
+    font-size: clamp(24px, 3vw, 34px);
 }
 
 .lead {

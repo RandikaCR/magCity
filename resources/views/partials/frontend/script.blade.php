@@ -38,9 +38,17 @@
 
 <script src="{{ asset('assets/backend/libs/sweetalert2/sweetalert2.min.js') }}"></script>
 
+<script>
+    function appCommonAssetsRoute($url = ''){
+        var $siteUrl = "{{ url('assets/common') }}/";
+        return $siteUrl + $url;
+    }
+</script>
+
 @yield('js')
 
 <script>
+
     function csrf_token(){
         $token = "{{ csrf_token() }}";
         return $token;

@@ -363,6 +363,25 @@
                         </div>
 
                         <div class="col-sm-4 mb-5">
+                            <a href="{{ url('/services#vehicle-painting') }}">
+                                <div class="card services-card">
+                                    <div class="card-header p-0">
+                                        <div class="widget-project-box">
+                                            <div class="item">
+                                                <img src="{{ asset('assets/common/images/services/p22.jpg') }}" alt="Vehicle Painting" class="img-fluid">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="text-center">
+                                            <p class="text-uppercase fw-bold mb-1 text-primary font-20">Vehicle Painting</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-4 mb-5">
                             <a href="{{ url('/services#wheel-alignment') }}">
                                 <div class="card services-card">
                                     <div class="card-header p-0">
